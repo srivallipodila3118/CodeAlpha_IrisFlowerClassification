@@ -1,20 +1,25 @@
 # Iris Flower Classification 🌸
 
-## Project Overview
-This project uses Machine Learning to classify Iris flowers into three species:
+📌 Project Overview
+This project uses Machine Learning to classify Iris flowers into three species using Machine Learning
+
+The model predicts:
+
 - Setosa
 - Versicolor
 - Virginica
 
-## Technologies Used
+🛠️ Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- Jupyter Notebook
 
-## Project Screenshots
+📊 Project Screenshots
 
 ### Dataset
 ![Dataset](images/dataset.jpg)
@@ -28,8 +33,26 @@ This project uses Machine Learning to classify Iris flowers into three species:
 ### Pairplot
 ![Pairplot](images/pairplot.jpg)
 
-## Machine Learning Model
-The project uses a classification algorithm trained on the Iris dataset to predict flower species.
+🤖 Machine Learning
 
-## Conclusion
-Successfully developed an Iris Flower Classification model using Python and Machine Learning.
+Dataset loading and preprocessing
+
+Model training and testing
+
+Model accuracy evaluation
+
+Confusion matrix visualization
+
+Pairplot visualization
+
+
+
+🎯 Conclusion
+
+Successfully implemented an Iris Flower Classification project using Python and Machine Learning.
+
+👩‍💻 Author
+
+Srivalli Podila
+
+GitHub: https://github.com/srivallipodila3118
